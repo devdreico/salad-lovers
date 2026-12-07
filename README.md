@@ -4,6 +4,10 @@ Sitio web multipágina para **Salad Lovers**, marca bogotana de ensaladas, bowls
 
 ![Vista previa de Salad Lovers](./public/og.jpg)
 
+**Demo en vivo:** https://salad-lovers.vercel.app · **Repo:** https://github.com/devdreico/salad-lovers
+
+> El dominio `saladlovers.co` es un supuesto de marca. Cuando se confirme, hay que actualizar `canonical`, `og:url`, `public/robots.txt` y `public/sitemap.xml`.
+
 ## Stack
 
 - **React 19** + **TypeScript** + **Vite 6**
@@ -42,8 +46,8 @@ Requiere Node 18 o superior.
 - **Menú filtrable**: categorías, búsqueda por ingrediente y filtro vegano.
 - **Formulario de contacto** con validación accesible; abre WhatsApp con el mensaje.
 - **Diseño responsive** verificado en 390, 768 y 1280 px, sin overflow horizontal.
-- **Accesibilidad**: skip link, foco visible, labels, `aria-*`, trampa de foco y cierre con `Esc` en el drawer, `prefers-reduced-motion`.
-- **SEO básico**: títulos y descripciones por ruta, Open Graph y favicon propio.
+- **Accesibilidad**: auditoría axe-core sin violaciones en las 5 rutas (contraste AA, landmarks, jerarquía de encabezados), skip link, foco visible, trampa de foco y cierre con `Esc` en el drawer, `prefers-reduced-motion`.
+- **SEO**: títulos y descripciones por ruta, Open Graph, `canonical`, `robots.txt` y `sitemap.xml`.
 
 ## Personalizar
 
@@ -90,7 +94,10 @@ El proyecto está listo para Vercel:
 vercel --prod
 ```
 
-`vercel.json` reescribe las rutas del cliente a `index.html`. Al conectar el repositorio de GitHub, cada push a `main` genera un deploy automático.
+`vercel.json` reescribe las rutas del cliente a `index.html`. El repositorio ya está conectado: cada push a `master` genera un deploy automático en producción.
+
+- Producción: https://salad-lovers.vercel.app
+- Panel: https://vercel.com/devdreico/salad-lovers
 
 ## Notas
 
